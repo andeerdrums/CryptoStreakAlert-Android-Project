@@ -1,0 +1,2 @@
+-keep class com.cryptostreak.alert.engine.** { *; }
+-keep class com.cryptostreak.alert.data.** { *; }
